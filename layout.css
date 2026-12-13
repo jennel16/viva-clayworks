@@ -39,6 +39,14 @@
 	padding: 0px 20px;
 }
 
+/* UTILITIES */
+
+.section-padding { padding: 30px 0px; }
+.text-center     { text-align: center; }
+.text-right      { text-align: right; }
+.img-full        { display: block; width: 100%; }
+
+/* SCREEN SIZES */
 
 /* ============================================
    EXTRA LARGE   1441 and below
@@ -105,14 +113,6 @@
 	.col-lg-12 { max-width: 100%; }
 
 }
-
-/* UTILITIES */
-
-.section-padding { padding: 84px 0px; }
-.text-center     { text-align: center; }
-.text-right      { text-align: right; }
-.img-full        { display: block; width: 100%; }
-
 
 /* ============================================
    TABLET   481 to 768

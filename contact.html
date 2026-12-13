@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head><!-- The head is a container for information ABOUT the page.
            Nothing in here appears on the page. The browser reads it, the visitor never sees it. -->
 
@@ -8,7 +8,13 @@
 	<!-- Tells a phone to use its real width instead of pretending to be a desktop. -->
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 	<!-- The browser tab text, and what Google shows in search results. Not a heading on the page. -->
+	<link rel="icon" href="images/vivaclayworks-icon.jpg">
 	<title>Contact | Vivaclay Works</title>
+	<meta name="description" content="A neighbourhood clay studio located in Edmonton.">
+	<meta property="og:title" content="Viva Clayworks">
+	<meta property="og:description" content="A neighbourhood clay studio located in Edmonton.">
+	<meta property="og:image" content="https://jennel16.github.io/viva-clayworks/images/custom-firing.jpg">
+	<meta property="og:url" content="https://jennel16.github.io/viva-clayworks/">
 
 	<!-- STYLES: normalize first, then layout, then style.
 	     General to specific. When two rules clash, the later one wins. -->
@@ -19,7 +25,203 @@
 	<!-- FONTS -->
 	<link rel="preconnect" href="https://fonts.googleapis.com">
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-	<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+	<link href="https://fonts.googleapis.com/css2?family=Carlito:ital,wght@0,400;0,700;1,400;1,700&family=Literata:ital,opsz,wght@0,7..72,200..900;1,7..72,200..900&display=swap" rel="stylesheet">
 
 </head>
+
+<body>
+	<header>
+		<!-- LOGO -->
+		<div>
+			<h3 class="wordmark">Viva Clayworks</h3>
+		</div>
+
+		<!-- NAVIGATION: a menu is a LIST of related links, so it is marked up as a ul with li inside.
+		     CSS takes the bullets off, but underneath it stays a list, because that is what it is. -->
+		<nav id="main-menu">
+			<ul>
+				<li><a class="nav-link" href="index.html">Home</a></li>
+				<li><a class="nav-link" href="about.html">About</a></li>
+				<li><a class="nav-link" href="services.html">Services</a></li>
+				<li><a class="nav-link nav-selected" href="contact.html">Contact</a></li>
+			</ul>
+		</nav>
+			<div class="hamburger">
+			<div class="hamburger-bar"></div>
+			<div class="hamburger-bar"></div>
+			<div class="hamburger-bar"></div>
+			</div>
+		</div>
+	</header>
+
+<!-- MAIN: everything between the header and the footer. This is the part that is
+	     actually THIS page. One <main> per page. -->
+	<main>
+		<section class="section-padding">
+			<div class="container">
+				<div class='row row-justify-center'>
+					<div class="col col-lg-12">
+						<h1>Contact Us</h1>
+					</div>
+				</div>
+
+				<div class="row row-align-center">
+					<div class="col col-lg-12">
+						<div class="hero-img">
+							<img src="images/girl-wheel.jpg" class="rounded-img-card-3" alt="girl using a pottery wheel">
+						</div>
+
+					</div>
+			</div>
+		</section>
+
+		<section class="section-padding background-brown">
+			<div class="container">
+				<div class="row row-justify-center">
+					<div class="col col-lg-10 text-center">
+					 <p class="call-out">Ready to join our creatively engaged community? Need a bit more information first? We’re looking forward to working with you.</p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- CONTACT SECTION -->
+		<section class="section-padding">
+			<div class="container">
+           
+           <!-- ROW -->
+			<div class="row row-justify-center">
+
+				<!-- COLUMN 1: location -->
+					<div class="col col-lg-5 col-md-4 col-sm-12">
+						<h4>contact</h4>
+						<ul class="no-bullets">
+						<li class="footer-text">(780) 413-0118</li>
+						<li class="footer-text">info@vivaclayworks.com</li>
+						<li class="footer-text">Facebook</li>
+						<li class="footer-text">Instagram</li>
+						<li class="footer-text city-space">101 81 Avenue<br>Edmonton, AB T6E 1W9</li>
+					
+
+						<h4>hours</h4>
+						<ul class="no-bullets">
+						<li class="footer-text">Monday &nbsp;<b>11am – 9pm</b></li>
+						<li class="footer-text">Tuesday &nbsp;<b>11am – 9pm</b></li>
+						<li class="footer-text">Wednesday &nbsp;<b>9am – 9pm</b></li>
+						<li class="footer-text">Thursday &nbsp;<b>11am – 9pm</b></li>
+						<li class="footer-text">Friday &nbsp;<b>11am – 9pm</b></li>
+						<li class="footer-text">Saturday &nbsp;<b>9am – 4pm</b></li>
+						<li class="footer-text">Sunday &nbsp;<b>12am – 3pm</b></li>
+						</ul>
+					</div>
+
+			<!-- COLUMN 2: fields -->
+			<div class="col col-lg-7 col-md-8 col-sm-12">
+				<h4>inquiries</h4>
+			
+			<form class="contact-form">
+				<div class="field">
+					<label for="FirstName" class="label">First Name</label>
+					<input type="text" id="FirstName" class="input-text">
+				</div>
+
+				<div class="field">
+					<label for="LastName" class="label">Last Name</label>
+					<input type="text" id="LastName" class="input-text">
+				</div>
+
+					<div class="field">
+					<label for="Email" class="label">Email</label>
+					<input type="text" id="Email" class="input-text">
+				</div>
+
+				<div class="field">
+					<label for="Phone" class="label">Phone</label>
+					<input type="text" id="Phone" class="input-text">
+				</div>
+
+				<div class="field field-wide">
+					<label for="Message" class="label">Message</label>
+					<textarea id="Message" class="input-message"></textarea>
+				</div>
+
+				<input type="submit" value="Send" class="button-2-small form-submit">
+			</form>
+		
+		</div><!-- row ends -->
+	</div><!-- container ends -->
+	
+		</section>
+
+		
+	</main>
+		
+	<footer class="section-padding background-brown">
+		<div class="container">
+
+			<!-- ROW -->
+			<div class="row row-justify-center">
+
+				<!-- COLUMN 1 -->
+				<div class="col col-lg-4">
+					<h4>Viva Clayworks</h4>
+					<p class="policy-text policy-space">Website Design by Jenna Nelson<br>© 2026 / All Rights Reserved</p>
+				</div>
+
+				<!-- COLUMN 2 -->
+				<div class="col col-lg-4">
+					<h4>contact</h4>
+						<ul class="no-bullets">
+						<li class="footer-text">(780) 413-0118</li>
+						<li class="footer-text">info@vivaclayworks.com</li>
+						<li class="footer-text">Facebook</li>
+						<li class="footer-text">Instagram</li>
+						<li class="footer-text city-space">101 81 Avenue<br>Edmonton, AB T6E 1W9</li>
+				</div>
+
+				<!-- COLUMN 3 -->
+				<div class="col col-lg-4">
+					<h4>hours</h4>
+					<ul class="no-bullets">
+						<li class="footer-text">Monday &nbsp;<b>11am – 9pm</b></li>
+						<li class="footer-text">Tuesday &nbsp;<b>11am – 9pm</b></li>
+						<li class="footer-text">Wednesday &nbsp;<b>9am – 9pm</b></li>
+						<li class="footer-text">Thursday &nbsp;<b>11am – 9pm</b></li>
+						<li class="footer-text">Friday &nbsp;<b>11am – 9pm</b></li>
+						<li class="footer-text">Saturday &nbsp;<b>9am – 4pm</b></li>
+						<li class="footer-text">Sunday &nbsp;<b>12am – 3pm</b></li>
+					</ul>
+				</div>
+
+			</div><!-- row ends -->
+
+		</div><!-- container ends -->
+	</footer>
+
+	<script>
+		const burger = document.querySelector(".hamburger");
+		const menu = document.querySelector("nav");
+
+		function setMenu(open) {
+			burger.setAttribute("aria-expanded", open);
+			menu.classList.toggle("is-open", open);
+		}
+
+		burger.addEventListener("click", function () {
+			setMenu(burger.getAttribute("aria-expanded") !== "true");
+		});
+
+		document.addEventListener("keydown", function (event) {
+			if (event.key === "Escape") {
+				setMenu(false);
+				burger.focus();
+			}
+		});
+
+		window.addEventListener("resize", function () {
+			setMenu(false);
+		});
+	</script>
+
+</body>
 </html>

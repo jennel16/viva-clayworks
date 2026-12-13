@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head><!-- The head is a container for information ABOUT the page.
            Nothing in here appears on the page. The browser reads it, the visitor never sees it. -->
 
@@ -8,7 +8,13 @@
 	<!-- Tells a phone to use its real width instead of pretending to be a desktop. -->
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 	<!-- The browser tab text, and what Google shows in search results. Not a heading on the page. -->
+	<link rel="icon" href="images/vivaclayworks-icon.jpg">
 	<title>Services | Vivaclay Works</title>
+	<meta name="description" content="A neighbourhood clay studio located in Edmonton.">
+	<meta property="og:title" content="Viva Clayworks">
+	<meta property="og:description" content="A neighbourhood clay studio located in Edmonton.">
+	<meta property="og:image" content="https://jennel16.github.io/viva-clayworks/images/custom-firing.jpg">
+	<meta property="og:url" content="https://jennel16.github.io/viva-clayworks/">
 
 	<!-- STYLES: normalize first, then layout, then style.
 	     General to specific. When two rules clash, the later one wins. -->
@@ -19,7 +25,318 @@
 	<!-- FONTS -->
 	<link rel="preconnect" href="https://fonts.googleapis.com">
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-	<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+	<link href="https://fonts.googleapis.com/css2?family=Carlito:ital,wght@0,400;0,700;1,400;1,700&family=Literata:ital,opsz,wght@0,7..72,200..900;1,7..72,200..900&display=swap" rel="stylesheet">
 
 </head>
+
+<body>
+	<header>
+		<!-- LOGO -->
+		<div>
+			<h3 class="wordmark">Viva Clayworks</h3>
+		</div>
+
+		<!-- NAVIGATION: a menu is a LIST of related links, so it is marked up as a ul with li inside.
+		     CSS takes the bullets off, but underneath it stays a list, because that is what it is. -->
+		<nav id="main-menu">
+			<ul>
+				<li><a class="nav-link" href="index.html">Home</a></li>
+				<li><a class="nav-link" href="about.html">About</a></li>
+				<li><a class="nav-link nav-selected" href="services.html">Services</a></li>
+				<li><a class="nav-link" href="contact.html">Contact</a></li>
+			</ul>
+		</nav>
+			<div class="hamburger">
+			<div class="hamburger-bar"></div>
+			<div class="hamburger-bar"></div>
+			<div class="hamburger-bar"></div>
+			</div>
+		</div>
+	</header>
+
+<!-- MAIN: everything between the header and the footer. This is the part that is
+	     actually THIS page. One <main> per page. -->
+	<main>
+		<section class="section-padding">
+			<div class="container">
+				<div class='row row-justify-center'>
+					<div class="col col-lg-12">
+						<h1>Our Services</h1>
+					</div>
+				</div>
+
+				<div class="row row-align-center">
+					<div class="col col-lg-12">
+						<div class="hero-img">
+							<img src="images/our-services.jpg" class="rounded-img-card-3" alt="unbaked clay pots">
+						</div>
+
+					</div>
+			</div>
+		</section>
+
+		<section class="section-padding background-brown">
+			<div class="container">
+				<div class="row row-justify-center">
+					<div class="col col-lg-10 text-center">
+					 <p class="call-out">Here are some of the services our studio offers:</p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+
+
+		<section class="section-padding">
+			<div class="container">
+
+				<div class="row row-align-center">
+
+				<div class="col col-lg-6">
+					<h2>Wheel Classes</h2>
+					<p>Our Wheel Classes cost $280 for the 6 weeks, $44.95 for clay and $26.95 for our tool kit.</p>
+					<p>Mondays: 6-9 pm <br>Tuesdays: 1-4 pm and 6-9 pm <br>Wednesdays: 9-12 pm and 6-9 pm <br>Thursdays: 1-4 pm and 6-9 pm <br>Fridays: 1-4 pm and 6-9 pm <br>Saturdays 9-12 pm and 12:30-3:30pm</p>
+				</div>
+
+					<div class="col col-lg-6">
+						<img src="images/wheel-classes.jpg" class="rounded-img-card-2" alt="pottery on a wheel">
+					</div>
+
+				</div>
+			</div>
+				
+		</section>
+
+		<section class="section-padding background-brown">
+			<div class="container">
+
+				<div class="row row-align-center">
+
+				<div class="col col-lg-6">
+						<img src="images/pottery-night.jpg" class="rounded-img-card-2" alt="pottery on a wheel in the evening">
+					</div>
+
+
+				<div class="col col-lg-6">
+					<h2>Pottery Night Experience</h2>
+					<p>These events cost $75 per person, and are designed for adults. We host these most Saturdays and Sundays at 4 and 6 pm. Each 90 minute class will be on the wheel. You will be given a demonstration and then go step by step along with the instructor, we try our very best to have you make a successful piece. It takes 3-4 weeks for us to process and finish your pieces. We will call you when they are ready for pickup. After receiving your pick up call request, we will hold your pieces for 30 days.</p>
+				</div>
+
+				</div>
+			</div>
+								
+		</section>
+
+		<section class="section-padding">
+			<div class="container">
+
+				<div class="row row-align-center">
+
+				<div class="col col-lg-6">
+					<h2>Before You Arrive</h2>
+					<p>Wear clothing and shoes that are comfortable and that you are not afraid to get dirty (aprons are provided). Long hair should be tied back, and accessories should be removed. If your nails are long (past the end of your fingers) please tell your instructor. Parking is free in our back lot (accessible via a driveway on the west of our building).</p>
+				</div>
+
+					<div class="col col-lg-6">
+						<img src="images/before-arrive.jpg" class="rounded-img-card-2" alt="apron hanging up">
+					</div>
+
+				</div>
+			</div>
+				
+		</section>
+
+		<section class="section-padding background-brown">
+			<div class="container">
+				<div class="row row-justify-center">
+					<div class="col col-lg-10 text-center">
+					 <p class="call-out">Call us now to book your first class!</p>
+					 <a class="button-3 nav-visit" href="contact.html">Contact</a>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="section-padding background-light-brown">
+			<div class="container">
+				<div class="row row-align-center">
+					<div class="col col-lg-12">
+						<h2>Cancellations & Refunds</h2>
+						<p>If you have already paid for a future course we will assist you to rebook into the future.</p>
+						<p>We can also convert your purchase into a gift voucher which would be valid for two years. This would allow you to apply it to a future course, clay, tools, a pottery night experience or purchasing pieces from our shop.</p>
+						<p>If you wish to request a refund for (a 6-week course, clay and tools), (a 6-week course and clay) or (a 6-week course) a $50 admin fee will be held back.</p>
+						<p>If you are cancelling a Pottery Night Event, please do so 7 days in advance for full refund. Within 7 days we will try to rebook you.</p>
+						<p>Late Policy: Pottery Night Events start on the hour, if you are 15+ minutes late, we will rebook you for another time.</p>
+						<p>If you have paid for a course in advance and wish to exercise one of these options please email us at info@vivaclayworks.com. This will assist us in keeping your requests organized.</p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="section-padding background-brown">
+			<div class="container">
+
+				<div class="row row-align-center">
+
+				<div class="col col-lg-6">
+					<h2>Custom Firing</h2>
+					<p>Bring your kiln ready pieces to us. Costs are based on spaced used in the kiln when firing cone 04, 06 and 6. We will measure your pieces and give you an estimate. If you need a different firing service we will charge by the load. Please ensure that you know exactly what kind of clay you are bringing to us, and legibly sign each piece.</p>
+				</div>
+
+					<div class="col col-lg-6">
+						<img src="images/custom-firing.jpg" class="rounded-img-card-2" alt="terracotta pots">
+					</div>
+
+				</div>
+			</div>
+				
+		</section>
+
+		<section class="section-padding background-light-brown">
+			<div class="container">
+
+				<div class="row">
+					<div class="col col-lg-12">
+						<h2 class="text-center">Types of Firings</h2>
+					</div>
+				</div>
+
+				<div class="row">
+
+					<div class="col col-lg-4 col-md-12 col-sm-12">
+						<img src="images/bisque.jpg" class="rounded-img-card" alt="bisque fired pots">
+						<h3 class="text-center">Bisque</h3>
+						<p class="text-center">Cone 04, Electric.</p>
+						<img src="images/wood.jpg" class="rounded-img-card img-space" alt="wood fired pots">
+						<h3 class="text-center">Wood</h3>
+						<p class="text-center">Cone 10, Electric. Specialty, happens mostly in the fall.</p>
+					</div>
+
+					<div class="col col-lg-4 col-md-12 col-sm-12">
+						<img src="images/glaze.jpg" class="rounded-img-card" alt="glaze fired pottery">
+						<h3 class="text-center">Glaze</h3>
+						<p class="text-center">Cone 6, Electric.</p>
+						<img src="images/salt-soda.jpg" class="rounded-img-card img-space" alt="salt and soda fired pitcher">
+						<h3 class="text-center">Salt & Soda</h3>
+						<p class="text-center">Cone 10, Gas. Specialty, happens mostly in the fall.</p>
+					</div>
+
+					<div class="col col-lg-4 col-md-12 col-sm-12">
+						<img src="images/lustre.jpg" class="rounded-img-card" alt="lustre fired bowls">
+						<h3 class="text-center">Lustre</h3>
+						<p class="text-center">Cone 18, Electric. Specialty.</p>
+						<img src="images/raku.jpg" class="rounded-img-card img-space" alt="raku fired pot">
+						<h3 class="text-center">Raku</h3>
+						<p class="text-center">Propane. Specialty, we host workshops in the summer.</p>
+					</div>
+
+								
+		</section>
+
+		<section class="section-padding background-brown">
+			<div class="container">
+				<div class="row row-justify-center">
+					<div class="col col-lg-10 text-center">
+					 <p class="call-out">Interested in our firing services? Give us a call!</p>
+					 <a class="button-3 nav-visit" href="contact.html">Contact</a>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section class="section-padding background-light-brown">
+			<div class="container">
+
+				<!-- ROW -->
+				<div class="row row-align-center">
+
+					<!-- COLUMN 1: the details -->
+					<div class="col col-lg-4">
+						<h2>Visit Us</h2>
+
+						<h4>location</h4>
+						<p>10125 81 Avenue<br>Edmonton, AB T6E 1W9</p>
+
+						<a class="button-2 nav-visit" href="contact.html">Contact</a>
+					</div>
+
+					<!-- COLUMN 2: the map -->
+					<div class="col col-lg-8">
+						<img src="images/map.png" class="map-img" alt="map showing the location of viva clayworks">
+					</div>
+
+				</div><!-- row ends -->
+
+			</div><!-- container ends -->
+		</section>
+	</main>
+		
+	<footer class="section-padding background-brown">
+		<div class="container">
+
+			<!-- ROW -->
+			<div class="row row-justify-center">
+
+				<!-- COLUMN 1 -->
+				<div class="col col-lg-4">
+					<h4>Viva Clayworks</h4>
+					<p class="policy-text policy-space">Website Design by Jenna Nelson<br>© 2026 / All Rights Reserved</p>
+				</div>
+
+				<!-- COLUMN 2 -->
+				<div class="col col-lg-4">
+					<h4>contact</h4>
+						<ul class="no-bullets">
+						<li class="footer-text">(780) 413-0118</li>
+						<li class="footer-text">info@vivaclayworks.com</li>
+						<li class="footer-text">Facebook</li>
+						<li class="footer-text">Instagram</li>
+						<li class="footer-text city-space">101 81 Avenue<br>Edmonton, AB T6E 1W9</li>
+				</div>
+
+				<!-- COLUMN 3 -->
+				<div class="col col-lg-4">
+					<h4>hours</h4>
+					<ul class="no-bullets">
+						<li class="footer-text">Monday &nbsp;<b>11am – 9pm</b></li>
+						<li class="footer-text">Tuesday &nbsp;<b>11am – 9pm</b></li>
+						<li class="footer-text">Wednesday &nbsp;<b>9am – 9pm</b></li>
+						<li class="footer-text">Thursday &nbsp;<b>11am – 9pm</b></li>
+						<li class="footer-text">Friday &nbsp;<b>11am – 9pm</b></li>
+						<li class="footer-text">Saturday &nbsp;<b>9am – 4pm</b></li>
+						<li class="footer-text">Sunday &nbsp;<b>12am – 3pm</b></li>
+					</ul>
+				</div>
+
+			</div><!-- row ends -->
+
+		</div><!-- container ends -->
+	</footer>
+
+	<script>
+		const burger = document.querySelector(".hamburger");
+		const menu = document.querySelector("nav");
+
+		function setMenu(open) {
+			burger.setAttribute("aria-expanded", open);
+			menu.classList.toggle("is-open", open);
+		}
+
+		burger.addEventListener("click", function () {
+			setMenu(burger.getAttribute("aria-expanded") !== "true");
+		});
+
+		document.addEventListener("keydown", function (event) {
+			if (event.key === "Escape") {
+				setMenu(false);
+				burger.focus();
+			}
+		});
+
+		window.addEventListener("resize", function () {
+			setMenu(false);
+		});
+	</script>
+
+</body>
 </html>
