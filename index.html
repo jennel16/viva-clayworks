@@ -29,8 +29,10 @@
 
 </head>
 
-<body>
-	<header>
+<body><!-- The body holds everything the visitor actually SEES. -->
+	<header><!-- HEADER: the strip along the top. It is the same on every page of the site,
+	     which is why it lives outside <main>. -->
+		
 		<!-- LOGO -->
 		<div>
 			<p class="wordmark">Viva Clayworks</p>
@@ -56,34 +58,48 @@
 <!-- MAIN: everything between the header and the footer. This is the part that is
 	     actually THIS page. One <main> per page. -->
 	<main>
+		<!-- SECTION: one horizontal band of the page. Look at the mockup: every time the background colour changes, a new section starts. This page has five.
+
+		     From here on, every section has the same four levels:
+		         section  →  container  →  row  →  col
+		     The section is the band. The container holds the width. The row makes its
+		     children sit side by side. The columns are the things sitting side by side. -->
+
+		<!-- HERO SECTION: the first thing a visitor sees.
+		     One wide column, centred. 8 out of 12, pushed to the middle by row-justify-center. -->
 		<section class="section-padding">
 			<div class="container">
+				<!-- DIV: a plain box with no meaning. The class is what gives it a job. -->
 				<div class='row row-justify-center'>
 					<div class="col col-lg-8 col-md-12 col-sm-12">
+						<!-- h1 is the most important heading on the page. Only ever one per page. -->
 						<h1 class="parent-container">Let's Make Something</h1>
 					</div>
-				</div>
+				</div><!-- row ends -->
 
 				<div class="row row-align-center">
 					<div class="col col-lg-12 col-md-12 col-sm-12">
+						<!-- img has no closing tag. An image is a thing, not a container, so there is nothing to wrap around and nothing to close. img-full makes it fill its column. Every image needs alt text. -->
 						<div class="hero-img">
 							<img src="images/clay-painting.jpg" class="rounded-img-card-3" alt="person brushing over clay">
 						</div>
 					</div>
-				</div>
-			</div>
+				</div><!-- row ends -->
+			</div><!-- container ends -->
 		</section>
 
+		<!-- CALL OUT BAND -->
 		<section class="section-padding background-brown">
 			<div class="container">
 				<div class="row row-justify-center">
 					<div class="col col-lg-10 col-md-10 col-sm-10 text-center">
 					 <p class="call-out">We are a local clay studio located in the Strathcona area of Edmonton. Come shop our locally made goods and wares!</p>
 					</div>
-				</div>
-			</div>
+				</div><!-- row ends -->
+			</div><!-- container ends -->
 		</section>
 
+		<!-- THE TEAM SECTION -->
 		<section class="section-padding">
 			<div class="container">
 
@@ -98,22 +114,25 @@
 						<img src="images/the-team.jpg" class="rounded-img-card-2" alt="person assembling pottery">
 					</div>
 
-				</div>
-			</div>
-				
+				</div><!-- row ends -->
+			</div><!-- container ends -->
 		</section>
 
+		<!-- OUR SERVICES SECTION -->
 		<section class="section-padding background-brown">
 			<div class="container">
 
+				<!-- ROW -->
 				<div class="row row-justify-center">
 					<div class="col col-lg-12 col-md-12 col-sm-12">
 						<h2 class="text-center">Our Services</h2>
 					</div>
-				</div>
+				</div><!-- row ends -->
 
+				<!-- ROW -->
 				<div class="row">
-
+					
+					<!-- COLUMN 1 -->
 					<div class="col col-lg-4 col-md-6 col-sm-12">
 						<img src="images/clay-classes.jpg" class="rounded-img-card" alt="person touching up clay bowl">
 						<h3 class="text-center">Clay Classes</h3>
@@ -121,6 +140,7 @@
 						<a class="button" href="services.html">More Info</a>
 					</div>
 
+					<!-- COLUMN 2 -->
 					<div class="col col-lg-4 col-md-6 col-sm-12">
 						<img src="images/kids-painting.jpg" class="rounded-img-card" alt="kids painting pottery">
 						<h3 class="text-center">Private Events</h3>
@@ -128,18 +148,18 @@
 						<a class="button" href="contact.html">Contact Us</a>
 					</div>
 
+					<!-- COLUMN 3 -->
 					<div class="col col-lg-4 col-md-6 col-sm-12">
 						<img src="images/clay-pottery.jpg" class="rounded-img-card" alt="terracotta pots">
 						<h3 class="text-center">Firing Services</h3>
 						<p class="text-center text-align">Custom firing is available, along with bisque, lustre, etc.</p>
 						<a class="button" href="services.html">More Info</a>
 					</div>
-				</div>
-			</div>
-
-								
+				</div><!-- row ends -->
+			</div><!-- container ends -->
 		</section>
 
+		<!-- VISIT US SECTION -->
 		<section class="section-padding background-light-brown">
 			<div class="container">
 
@@ -164,7 +184,8 @@
 			</div><!-- container ends -->
 		</section>
 	</main>
-		
+	
+	<!-- FOOTER -->	
 	<footer class="section-padding background-brown">
 		<div class="container">
 
