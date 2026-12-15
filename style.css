@@ -18,6 +18,7 @@ z-index: 10;
 }
 
 /* the button: strip the browser's button styling */
+
 .hamburger {
 	display: none;
 	background: none;
@@ -37,6 +38,7 @@ z-index: 10;
 }
 
 /* swap the icons. closed shows the menu, open shows the X. */
+
 .hamburger .icon-close {
 	display: none;
 }
@@ -66,6 +68,7 @@ nav.is-open ul {
 }
 
 /* BACKGROUNDS */
+
 body { background-color: #7C645E; }
 
 .background-brown { background-color: #261D00; }
@@ -158,6 +161,7 @@ p {
 }
 
 /* NAVIGATION */
+
 nav li { list-style: none; padding-left: 0;}
 nav ul { display: flex; justify-content: center; gap: 70px; }
 .nav-link { color: #EEEBD1; text-decoration: none; font-weight: bold; font-family: "Carlito", sans-serif; font-size: 18px;}
@@ -224,6 +228,7 @@ nav ul { display: flex; justify-content: center; gap: 70px; }
 }
 
 /*BUTTONS*/
+
 .button {
 	display: flex;
 	line-height: 1;
@@ -296,6 +301,7 @@ nav ul { display: flex; justify-content: center; gap: 70px; }
 }
 
 /* FORM */
+
 .contact-form {
 	display: grid;
 	grid-template-columns: 1fr 1fr;
@@ -342,7 +348,8 @@ nav ul { display: flex; justify-content: center; gap: 70px; }
   font-size: 16px;
 }
 
-/*OTHER OVERRIDES*/
+/*GENERAL*/
+
 .city-space {
 	line-height: 142%;
 	margin-top: 15px;
@@ -363,6 +370,7 @@ nav ul { display: flex; justify-content: center; gap: 70px; }
 /*MEDIA SCREENS*/
 
 /*EXTRA LARGE*/
+
 @media screen and (min-width: 1441px) {
 	h1 { font-size: 80px; }
   h2 { font-size: 50px; }
@@ -391,6 +399,7 @@ nav ul { display: flex; justify-content: center; gap: 70px; }
 }
 
 /*DESKTOP*/
+
 @media screen and (max-width: 1440px) and (min-width: 921px) {
 	header { display: flex; flex-wrap: nowrap; padding: 24px 6%; }
 	h1 { font-size: 60px; }
@@ -418,9 +427,8 @@ nav ul { display: flex; justify-content: center; gap: 70px; }
 	}
 }
 
-
-
 /*LAPTOP*/
+
 @media screen and (max-width: 920px) and (min-width: 665px) {
 	header { display: flex; flex-wrap: nowrap; padding: 24px 6%; }
 	h1 { font-size: 40px;  text-align: center; justify-content: center; align-items: center; max-width: 100%; margin-top: 0px;}
@@ -465,6 +473,7 @@ nav ul { display: flex; justify-content: center; gap: 70px; }
 }
 
 /*TABLET*/
+
 @media screen and (max-width: 664px) and (min-width: 481px) {
     nav        { display: none; }
     .hamburger { display: flex; }
@@ -517,6 +526,7 @@ nav ul { display: flex; justify-content: center; gap: 70px; }
 }
 
 /*SMARTPHONE*/
+
 @media screen and (max-width: 480px) {
     header     { padding: 16px 6%; }
     nav        { display: none; }
@@ -544,4 +554,4 @@ nav ul { display: flex; justify-content: center; gap: 70px; }
 		.footer-text { font-size: 15px; }
   	.policy-text { font-size: 15px; }
 
-		} 
+	} 
