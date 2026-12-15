@@ -52,7 +52,7 @@
    EXTRA LARGE   1441 and below
    ============================================ */
 
-@media screen and (min-width: 1161px) {
+@media screen and (min-width: 1441px) {
 
 	.col-lg-1  { max-width: 8.33%; }
 	.col-lg-2  { max-width: 16.67%; }
@@ -71,10 +71,10 @@
 
 
 /* ============================================
-   DESKTOP   1280 to 1440
+   DESKTOP   921 to 1440
    ============================================ */
  
- @media screen and (max-width: 1160px) and (min-width: 921px) {
+ @media screen and (max-width: 1440px) and (min-width: 921px) {
 	
 
 	.col-lg-1  { max-width: 8.33%; }
@@ -94,7 +94,7 @@
 
 
 /* ============================================
-   LAPTOP   769 to 1279
+   LAPTOP   665 to 920
    ============================================ */
 
    @media screen and (max-width: 920px) and (min-width: 665px) {
@@ -115,7 +115,7 @@
 }
 
 /* ============================================
-   TABLET   481 to 768
+   TABLET   481 to 664
    ============================================ */
 
 @media screen and (max-width: 664px) and (min-width: 481px) {
