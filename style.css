@@ -532,7 +532,7 @@ nav ul { display: flex; justify-content: center; gap: 70px; }
     h3 { font-size: 24px; }
     h4 { font-size: 20px; }
     p { font-size:  16px;}
-		.call-out { font-size: 17px; }
+		.call-out { font-size: 20px; }
     .wordmark { font-size: 20px; }
 		.section-padding { padding: 30px 0px; }
 		.button { white-space: nowrap;justify-self: center; align-items: center; font-size: 18px; padding: 16px 125px; border-radius: 10px; width: fit-content; margin-bottom: 20px;}
