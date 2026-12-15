@@ -496,7 +496,7 @@ nav ul { display: flex; justify-content: center; gap: 70px; }
   	min-height: 2lh
 	}
 
-    .call-out { font-size: 17px; }
+    .call-out { font-size: 20px; }
     .wordmark { font-size: 20px; }
 		.section-padding { padding: 30px 0px; }
 		.button { 
