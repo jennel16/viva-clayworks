@@ -369,7 +369,7 @@ nav ul { display: flex; justify-content: center; gap: 70px; }
   h3 { font-size: 34px; }
   p { font-size: 23px; }
   nav ul { gap: 70px }
-  .nav-link { font-size: 21px }
+  .nav-link { font-size: 25px }
   .section-padding { padding: 56px 0; }
   .rounded-img-card-3 { margin-bottom: 20px; }
   .button { white-space: nowrap; margin-bottom: 15px; font-size: 25px; padding: 20px 25px;}
@@ -390,7 +390,7 @@ nav ul { display: flex; justify-content: center; gap: 70px; }
 }
 
 /*DESKTOP*/
-@media screen and (max-width: 1441px) and (min-width: 921px) {
+@media screen and (max-width: 1440px) and (min-width: 921px) {
 	header { display: flex; flex-wrap: nowrap; padding: 24px 6%; }
 	h1 { font-size: 60px; }
 	.parent-container { display:flex; flex-direction: column; align-items: center;}
