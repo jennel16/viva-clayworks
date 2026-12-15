@@ -29,8 +29,10 @@
 
 </head>
 
-<body>
-	<header>
+<body><!-- The body holds everything the visitor actually SEES. -->
+	<header><!-- HEADER: the strip along the top. It is the same on every page of the site,
+	     which is why it lives outside <main>. -->
+		
 		<!-- LOGO -->
 		<div>
 			<p class="wordmark">Viva Clayworks</p>
@@ -67,9 +69,10 @@
 		     <!-- HERO SECTION: the first thing a visitor sees.
 		     One wide column, centred. 8 out of 12, pushed to the middle by row-justify-center. -->
 		<section class="section-padding">
-			<div class="container">
+			<div class="container"><!-- DIV: a plain box with no meaning. The class is what gives it a job. -->
 				<div class='row row-justify-center'>
 					<div class="col col-lg-12 col-md-12 col-sm-12">
+						<!-- h1 is the most important heading on the page. Only ever one per page. -->
 						<h1>Contact Us</h1>
 					</div>
 				</div>
@@ -77,14 +80,15 @@
 				<div class="row row-align-center">
 					<div class="col col-lg-12 col-md-12 col-sm-12">
 						<div class="hero-img">
+							<!-- img has no closing tag. An image is a thing, not a container, so there is nothing to wrap around and nothing to close. img-full makes it fill its column. Every image needs alt text. -->
 							<img src="images/girl-wheel.jpg" class="rounded-img-card-3" alt="girl using a pottery wheel">
 						</div>
-
 					</div>
-				</div>
-			</div>
+				</div><!-- row ends -->
+			</div><!-- container ends -->
 		</section>
 
+		<!-- CALL OUT BAND -->
 		<section class="section-padding background-brown">
 			<div class="container">
 				<div class="row row-justify-center">
@@ -106,23 +110,23 @@
 					<div class="col col-lg-5 col-md-12 col-sm-12">
 						<h4>contact</h4>
 						<ul class="no-bullets">
-						<li class="footer-text">(780) 413-0118</li>
-						<li class="footer-text">info@vivaclayworks.com</li>
-						<li class="footer-text">Facebook</li>
-						<li class="footer-text">Instagram</li>
-						<li class="footer-text city-space">101 81 Avenue<br>Edmonton, AB T6E 1W9</li>
+							<li class="footer-text">(780) 413-0118</li>
+							<li class="footer-text">info@vivaclayworks.com</li>
+							<li class="footer-text">Facebook</li>
+							<li class="footer-text">Instagram</li>
+							<li class="footer-text city-space">101 81 Avenue<br>Edmonton, AB T6E 1W9</li>
 						</ul>
 					
 
 						<h4>hours</h4>
 						<ul class="no-bullets">
-						<li class="footer-text">Monday &nbsp;<b>11am – 9pm</b></li>
-						<li class="footer-text">Tuesday &nbsp;<b>11am – 9pm</b></li>
-						<li class="footer-text">Wednesday &nbsp;<b>9am – 9pm</b></li>
-						<li class="footer-text">Thursday &nbsp;<b>11am – 9pm</b></li>
-						<li class="footer-text">Friday &nbsp;<b>11am – 9pm</b></li>
-						<li class="footer-text">Saturday &nbsp;<b>9am – 4pm</b></li>
-						<li class="footer-text">Sunday &nbsp;<b>12pm – 3pm</b></li>
+							<li class="footer-text">Monday &nbsp;<b>11am – 9pm</b></li>
+							<li class="footer-text">Tuesday &nbsp;<b>11am – 9pm</b></li>
+							<li class="footer-text">Wednesday &nbsp;<b>9am – 9pm</b></li>
+							<li class="footer-text">Thursday &nbsp;<b>11am – 9pm</b></li>
+							<li class="footer-text">Friday &nbsp;<b>11am – 9pm</b></li>
+							<li class="footer-text">Saturday &nbsp;<b>9am – 4pm</b></li>
+							<li class="footer-text">Sunday &nbsp;<b>12pm – 3pm</b></li>
 						</ul>
 					</div>
 
@@ -159,8 +163,8 @@
 				<input type="submit" value="Send" class="button-2-small form-submit">
 			</form>
 		
-		</div><!-- row ends -->
-	</div><!-- container ends -->
+			</div><!-- row ends -->
+		</div><!-- container ends -->
 	
 		</section>
 
